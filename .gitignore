@@ -1,0 +1,21 @@
+# Data files
+*.csv
+!cleaned_metadata.csv
+
+# Images and plots
+# images/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*~
+
+# Environment
+venv/
+env/
+.env
+
+# OS/Editor junk
+.DS_Store
+Thumbs.db
